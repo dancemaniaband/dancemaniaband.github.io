@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>DanceMania, party band dal vivo</title>
+<meta name="claude:search" content="Sito di una party band dance dal vivo: video di concerto a tutto schermo in apertura, calendario a scorrimento con date future e passate, i cinque musicisti su uno schermo da comandare con i nomi, video promo, galleria di foto e clip, contatti per il booking. Fondo nero con gradienti rosa, arancio e giallo che seguono il puntatore, cursore a palla da discoteca.">
+<meta name="description" content="DanceMania, party band dal vivo di cinque musicisti: la dance dagli anni 70 ai 2000 per feste di paese, locali, piazze ed eventi privati. Info e booking 347 840 0456.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="DanceMania, party band dal vivo">
+<meta property="og:description" content="La dance dagli anni 70 ai 2000. Info e booking 347 840 0456.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dancemaniaband.github.io/">
+<meta property="og:image" content="https://dancemaniaband.github.io/img/anteprima.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://dancemaniaband.github.io/">
+<link rel="icon" href="img/logo.png">
+<link rel="preload" as="image" href="img/header-poster.jpg">
+<link rel="preload" as="font" type="font/woff2" href="font/rethink.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="font/albert.woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicGroup","name":"DanceMania","genre":["Dance","Disco"],"telephone":["+39 347 840 0456","+39 392 369 8799"],"email":"dancemania.eventi@gmail.com","sameAs":["https://www.instagram.com/dancemania.music"],"member":[{"@type":"Person","name":"Corrado Beretta"},{"@type":"Person","name":"Elena Canti"},{"@type":"Person","name":"Riccardo Decisi"},{"@type":"Person","name":"Simone Antonini"},{"@type":"Person","name":"Marco Gorla"}]}</script>
+<style>
+/* Hallmark · v2.0.0 · genre: atmospheric · theme: custom · idea: "la sala è buia, la luce segue chi guarda" · vibe: "buio in sala, luce sul palco" · paper: black · accent: magenta, arancio, giallo del logo · faces: Rethink Sans · hero: video a tutto schermo · posture: restrained */
+/* waive 2a: il gradiente viola-rosa viene dal logo e dalle luci del palco, chiesto dal cliente */
+/* waive 7b: nero e bianco pieni, il fondo deve sparire accanto ai video */
+@font-face{font-family:"Rethink Sans";src:url(font/rethink.woff2) format("woff2");font-weight:400 800;font-display:swap}
+@font-face{font-family:"Albert Sans";src:url(font/albert.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{
+  --color-paper:#000;--color-paper-2:#141414;--color-ink:#fff;--color-muted:#a6a6a6;--color-rule:#333;--color-focus:#fff;
+  --color-magenta:#ff2d9b;--color-corallo:#ff6f6b;--color-arancio:#ffa04a;--color-giallo:#ffd21f;--color-viola:#4b0a63;--color-notte:#12021a;--color-spento:#2a1433;--color-spento-ink:#c3a9cc;
+  --color-veil:linear-gradient(to top,rgb(0 0 0/.88),rgb(0 0 0/.35) 42%,rgb(0 0 0/0) 70%);
+  --ombra:radial-gradient(ellipse 78% 105% at 8% 92%,rgb(0 0 0/.8),rgb(0 0 0/.6) 45%,rgb(0 0 0/0));
+  /* gradiente del logo: dal rosa in alto al giallo in basso, qui aperto intorno al puntatore */
+  --alba:radial-gradient(closest-side,var(--color-giallo),var(--color-arancio) 30%,var(--color-corallo) 52%,var(--color-magenta) 78%);
+  --accesa:radial-gradient(closest-side,rgb(214 20 122),rgb(158 18 140) 42%,var(--color-viola) 82%);
+  --bagliore:radial-gradient(closest-side,rgb(255 45 155/.62),rgb(160 24 150/.42) 38%,rgb(75 10 99/.28) 66%,rgb(18 2 26/0));
+  --font-body:"Rethink Sans",ui-sans-serif,sans-serif;--font-light:"Albert Sans",ui-sans-serif,sans-serif;
+  --text-xl:clamp(40px,6vw,96px);--text-lg:clamp(32px,4.4vw,64px);--text-md:clamp(24px,2.6vw,36px);--text-body:18px;--text-sm:16px;
+  --gutter:clamp(20px,4vw,64px);--gap:clamp(8px,1vw,16px);--section:clamp(72px,12vw,184px)
+}
+*{box-sizing:border-box;min-width:0}
+h1,h2,h3{text-wrap:balance}p,#calendario span,#calendario b{text-wrap:pretty}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:72px;background:var(--color-paper)}
+body{margin:0;color-scheme:dark;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-body)/1.5 var(--font-body);font-synthesis:none;-webkit-font-smoothing:antialiased}
+h1,h2,p,ol,ul{margin:0;padding:0}ol,ul{list-style:none}img,video{display:block;width:100%;height:auto}a{color:inherit}button{font:inherit;color:inherit;touch-action:manipulation}
+h1,h2{font-weight:800;letter-spacing:-.028em;line-height:.98;text-wrap:balance;overflow-wrap:break-word}
+h2{font-size:var(--text-lg)}
+.w{width:100%;max-width:1440px;margin-inline:auto;padding-inline:var(--gutter)}
+.s{padding-top:var(--section)}
+.btn{position:relative;isolation:isolate;overflow:clip;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:0;border-radius:4px;background:var(--color-ink);color:var(--color-paper);font-weight:600;font-size:var(--text-body);text-decoration:none;white-space:nowrap;cursor:pointer}
+/* luce: un gradiente dentro l'elemento che segue il puntatore (--mx e --my arrivano dallo script) */
+.luce{position:relative;isolation:isolate;overflow:clip}
+.luce::before{content:"";position:absolute;z-index:-1;left:50%;top:50%;width:max(260%,520px);aspect-ratio:1;margin:calc(max(260%,520px)/-2) 0 0 calc(max(260%,520px)/-2);background:var(--alba) var(--color-magenta);transform:translate(var(--mx,0px),var(--my,0px));transition:transform .6s cubic-bezier(.2,.7,.2,1),opacity .35s ease-out;pointer-events:none}
+#contatti.luce::before{width:135%;margin:-67.5% 0 0 -67.5%;transition-duration:.9s}
+.btn.luce::before{opacity:0}
+.btn.luce:is(:hover,:focus-visible)::before,a:hover>.btn.luce::before{opacity:1}
+.btn:active{transform:translateY(1px)}
+.link{display:inline-flex;align-items:center;min-height:48px;text-underline-offset:6px;text-decoration-thickness:1px;font-weight:500}
+.link:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--color-focus);outline-offset:4px}
+#palla{position:fixed;left:0;top:0;width:38px;height:38px;z-index:99;pointer-events:none;opacity:0}
+.palla,.palla *{cursor:none!important}
+.salta{position:absolute;left:16px;top:-80px;z-index:9;background:var(--color-ink);color:var(--color-paper);padding:12px 20px}.salta:focus{top:12px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="salta" href="#date">Vai alle date</a>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--color-paper)}
+header .w{display:flex;align-items:center;gap:clamp(16px,2.4vw,36px);height:72px}
+header .logo{margin-right:auto;flex:none}
+header .logo img{width:auto;height:52px}
+header a:not(.btn,.logo){display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500;font-size:var(--text-sm);white-space:nowrap}
+header a:not(.btn,.logo):hover{color:var(--color-magenta)}
+header .btn{min-height:44px;padding-inline:20px;font-size:var(--text-sm)}
+.btn.org{background:var(--color-magenta);color:var(--color-paper)}
+header .menu{display:flex;align-items:center;gap:inherit}
+#menu{display:none;order:3;position:relative;flex:none;width:48px;height:48px;margin-right:-12px;padding:0;border:0;background:none;color:inherit;cursor:pointer}
+#menu span{position:absolute;left:11px;top:23px;width:26px;height:2px;background:var(--color-ink);transition:transform .25s ease-out,opacity .15s ease-out}
+#menu span:first-child{transform:translateY(-8px)}#menu span:last-child{transform:translateY(8px)}
+#menu[aria-expanded=true] span{opacity:0}#menu[aria-expanded=true] span:first-child{opacity:1;transform:rotate(45deg)}#menu[aria-expanded=true] span:last-child{opacity:1;transform:rotate(-45deg)}
+@media(max-width:1020px){
+header .w{gap:8px}#menu{display:block}
+header .menu{position:fixed;inset:72px 0 0;flex-direction:column;align-items:flex-start;gap:4px;padding:clamp(16px,5vh,48px) var(--gutter) 32px;overflow-y:auto;overscroll-behavior:contain;background:linear-gradient(var(--color-paper),var(--color-notte) 60%,var(--color-viola));visibility:hidden;opacity:0;transition:opacity .25s ease-out,visibility 0s .25s}
+#menu[aria-expanded=true]+.menu{visibility:visible;opacity:1;transition:opacity .25s ease-out}
+header .menu a:not(.btn){min-height:56px;font-size:clamp(34px,9vw,52px);font-weight:800;letter-spacing:-.04em;line-height:1.1}
+header .menu .org{display:inline-flex;min-height:48px;margin-top:24px;flex:none}
+html.aperto{overflow:hidden}
+}
+.hero{position:relative;height:calc(100svh - 72px);min-height:520px;max-height:1100px;overflow:clip;background:var(--color-paper);color:var(--color-ink)}
+.hero video{position:absolute;inset:0;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:var(--ombra),var(--color-veil)}
+.hero .w{position:absolute;inset:auto 0 0;z-index:1;padding-bottom:clamp(28px,4vw,56px)}
+.hero h1{font-size:clamp(28px,min(9vw,3.4vw + 22px),88px);max-width:none}
+.hero h1 span{display:block;white-space:nowrap}
+.hero .riga{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px 40px;margin-top:clamp(20px,2.4vw,32px)}
+.hero .nome{font:350 clamp(28px,4vw,64px)/1 var(--font-light);letter-spacing:.01em;max-width:none;margin-bottom:clamp(12px,1.4vw,20px)}
+.hero .riga p{font-size:clamp(18px,1.5vw,22px);max-width:42ch}
+.hero .azioni{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+</style>
+<header><nav class="w" aria-label="Principale">
+  <a class="logo" href="#inizio"><img src="img/logo.png" width="900" height="406" alt="DanceMania, torna all’inizio"></a>
+  <button type="button" id="menu" aria-expanded="false" aria-controls="voci-menu" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+  <div class="menu" id="voci-menu"><a href="#date">Date</a><a href="#band">Band</a><a href="#video">Video</a><a href="#foto">Foto</a><a class="btn luce org" href="#organizzatori">Materiali per gli organizzatori</a></div>
+  <a class="btn luce" href="#contatti">Contattaci</a>
+</nav></header>
+<main id="inizio">
+<section class="hero">
+  <video id="apertura" muted loop playsinline autoplay preload="auto" poster="img/header-poster.jpg" aria-hidden="true" tabindex="-1"><source src="video/header-720.mp4" type="video/mp4" media="(max-width:760px)"><source src="video/header-1080.mp4" type="video/mp4"></video>
+  <div class="w"><p class="nome">DANCEMANIA</p><h1><span>Uno show</span> <span>di musica dance</span> <span>dagli anni 70 ai 2000</span></h1>
+    <div class="riga"><p>Una formazione esplosiva per le vostre serate. Canteremo, balleremo e ci divertiremo insieme.</p>
+    <div class="azioni"><a class="btn luce" href="#contatti">Contattaci</a></div></div>
+  </div>
+</section>
+
+<style>
+#date{padding-block:clamp(72px,9vw,136px);background:linear-gradient(var(--color-paper),var(--color-notte) 30%,var(--color-notte) 70%,var(--color-paper))}
+#date.luce::before{width:max(90%,900px);margin:calc(max(90%,900px)/-2) 0 0 calc(max(90%,900px)/-2);background:var(--bagliore);transition-duration:1.1s}
+#date .testa{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px 32px;margin-bottom:clamp(28px,3.4vw,48px)}
+.frecce{display:flex;gap:8px}
+.frecce .btn{width:56px;height:56px;padding:0}.frecce svg{width:24px;height:24px}
+@media(max-width:560px){#date .testa{flex-wrap:nowrap;align-items:center}.frecce .btn{width:48px;height:48px}}
+#calendario{display:flex;gap:var(--gap);overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;scroll-padding-inline:max(var(--gutter),calc((100% - 1440px)/2 + var(--gutter)));padding:4px max(var(--gutter),calc((100% - 1440px)/2 + var(--gutter)))}
+#calendario::-webkit-scrollbar{display:none}
+#calendario li{position:relative;isolation:isolate;overflow:clip;flex:none;width:clamp(256px,24vw,340px);min-height:clamp(300px,27vw,380px);padding:24px;display:flex;flex-direction:column;background:var(--color-magenta);color:var(--color-paper);scroll-snap-align:start;border-radius:4px}
+#calendario li::before{--mx:20%;--my:32%}
+#calendario li:not(.passata)::after{content:"";position:absolute;z-index:-1;left:50%;top:50%;width:260%;aspect-ratio:1;margin:-130% 0 0 -130%;background:var(--accesa);opacity:0;transform:translate(var(--mx,0px),var(--my,0px));transition:transform .6s cubic-bezier(.2,.7,.2,1),opacity .35s ease-out;pointer-events:none}
+#calendario li:not(.passata):is(:hover,:focus-within){color:var(--color-ink)}
+#calendario li:not(.passata):is(:hover,:focus-within)::after{opacity:1}
+#calendario time{font-size:clamp(88px,9vw,136px);font-weight:800;letter-spacing:-.035em;line-height:.8;font-variant-numeric:tabular-nums}
+#calendario small{display:block;margin-top:16px;font-size:var(--text-body);font-weight:600}
+#calendario div{margin-top:auto}
+#calendario b{display:block;font-size:var(--text-md);font-weight:800;letter-spacing:-.025em;line-height:1.02;overflow-wrap:break-word}
+#calendario div span{display:block;margin-top:8px;font-weight:600}
+#calendario .passata{background:var(--color-spento);color:var(--color-spento-ink)}
+#calendario .passata::before{background:var(--bagliore);opacity:0}
+#calendario .passata:hover::before{opacity:1}
+#calendario .passata:hover{color:var(--color-ink)}
+#calendario .link{color:inherit}
+#date .nuove{margin-top:clamp(24px,2.6vw,36px);display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;font-size:clamp(18px,1.6vw,22px);font-weight:600}
+</style>
+<section id="date" class="luce">
+  <div class="w testa"><h2>Calendario date</h2><div class="frecce"><button class="btn luce" type="button" id="indietro" aria-label="Date precedenti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button><button class="btn luce" type="button" id="avanti" aria-label="Date successive"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button></div></div>
+  <ol id="calendario" tabindex="0" aria-label="Tutte le date, scorri di lato">
+    <li class="luce"><time datetime="2026-12-31">31</time><small>dicembre 2026, giovedì</small><div><b>Capodanno</b><span>Varenna</span></div></li>
+    <li class="luce"><time datetime="2027-01-09">9</time><small>gennaio 2027, sabato</small><div><b>The Club</b><span>Senago</span></div></li>
+    <li class="luce"><time datetime="2027-01-22">22</time><small>gennaio 2027, venerdì</small><div><b>Spirit de Milan</b><span>Ex Macello, via Molise 62, Milano</span></div></li>
+    <li class="luce"><time datetime="2027-02-05">5</time><small>febbraio 2027, venerdì</small><div><b>O’Connors Pub</b><span>Verbania</span></div></li>
+  </ol>
+  <p class="w nuove">Nuove date in arrivo. <a class="btn luce" href="#contatti">Contattaci</a></p>
+</section>
+
+<style>
+#band .griglia{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:var(--gutter);align-items:center}
+#nomi{margin-top:clamp(28px,3.4vw,48px)}
+#nomi button{display:block;width:100%;padding:12px 0;border:0;background:none;text-align:left;cursor:pointer;color:var(--color-muted)}
+#nomi b{display:block;font-size:clamp(26px,3vw,44px);font-weight:800;letter-spacing:-.025em;line-height:1.1}
+#nomi button:hover small,#nomi button[aria-pressed=true] small{color:var(--color-ink)}
+#nomi button:is(:hover,[aria-pressed=true]) b{color:var(--color-magenta)}
+#nomi small{display:block;margin-top:8px;font-size:var(--text-sm)}
+#schermo{position:relative;aspect-ratio:4/3;background:var(--color-paper-2);overflow:clip}
+#schermo video{position:absolute;inset:0;height:100%;object-fit:cover;opacity:0;transition:opacity .25s ease-out}
+#schermo video.su{opacity:1}
+@media(max-width:860px){#band .griglia{grid-template-columns:minmax(0,1fr);gap:28px}#schermo{aspect-ratio:16/10;margin-inline:calc(-1*var(--gutter))}#band .schermo{order:1;position:sticky;top:72px;z-index:1;align-self:start}#band .testo{order:0;display:contents}#band .intro{order:0}#nomi{order:2;margin-top:0}}
+</style>
+<section id="band" class="s"><div class="w griglia">
+  <div class="testo"><div class="intro"><h2>La band</h2></div>
+    <ul id="nomi">
+      <li><button type="button" aria-pressed="true"><b>Corrado Beretta</b><small>Voce</small></button></li>
+      <li><button type="button" aria-pressed="false"><b>Elena Canti</b><small>Voce</small></button></li>
+      <li><button type="button" aria-pressed="false"><b>Riccardo Decisi</b><small>Chitarra e cori</small></button></li>
+      <li><button type="button" aria-pressed="false"><b>Simone Antonini</b><small>Basso e cori</small></button></li>
+      <li><button type="button" aria-pressed="false"><b>Marco Gorla</b><small>Batteria</small></button></li>
+    </ul></div>
+  <div class="schermo"><div id="schermo" aria-hidden="true">
+    <video class="su" muted loop playsinline preload="none" tabindex="-1" poster="band/voce-giacca.jpg" src="band/voce-giacca.mp4"></video>
+    <video muted loop playsinline preload="none" tabindex="-1" poster="band/voce-elena.jpg" src="band/voce-elena.mp4"></video>
+    <video muted loop playsinline preload="none" tabindex="-1" poster="band/chitarra.jpg" src="band/chitarra.mp4"></video>
+    <video muted loop playsinline preload="none" tabindex="-1" poster="band/basso.jpg" src="band/basso.mp4"></video>
+    <video muted loop playsinline preload="none" tabindex="-1" poster="band/batteria.jpg" src="band/batteria.mp4"></video>
+  </div></div>
+</div></section>
+
+<style>
+#video{margin-top:var(--section)}
+#promo{position:relative;display:block;aspect-ratio:16/9;max-height:92svh;width:100%;overflow:clip;background:var(--color-paper-2);text-decoration:none}
+#promo img,#promo iframe,#promo video{width:100%;height:100%;object-fit:cover;border:0;display:block}
+#promo .btn{position:absolute;left:var(--gutter);bottom:clamp(20px,3.4vw,48px);gap:12px}
+#promo svg{width:14px;height:16px;flex:none}
+@media(max-width:560px){#promo .btn{left:20px;bottom:20px}}
+</style>
+<section id="video" aria-label="Video promo">
+  <a id="promo" href="https://www.youtube.com/watch?v=v9tK5nKnwFQ" target="_blank" rel="noopener"><video muted loop playsinline preload="none" poster="img/promo.jpg" aria-hidden="true" tabindex="-1"><source src="video/promo-720.mp4" type="video/mp4" media="(max-width:760px)"><source src="video/promo-1080.mp4" type="video/mp4"></video><span class="btn luce"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M0 0l14 8L0 16z" fill="currentColor"/></svg>Guarda il video promo</span></a>
+</section>
+
+<style>
+#voci{padding-block:clamp(40px,4.4vw,72px) 0}
+#voci h2{font-size:var(--text-md)}
+#voci .nastro{overflow:clip;margin-top:clamp(20px,2vw,32px);-webkit-mask-image:linear-gradient(90deg,transparent,var(--color-paper) 6%,var(--color-paper) 94%,transparent);mask-image:linear-gradient(90deg,transparent,var(--color-paper) 6%,var(--color-paper) 94%,transparent)}
+#voci .corsia{display:flex;width:max-content;animation:scorre var(--durata,80s) linear infinite}
+#voci .nastro:is(:focus-visible,.ferma) .corsia{animation-play-state:paused}
+@media(hover:hover) and (pointer:fine){#voci .nastro:hover .corsia{animation-play-state:paused}}
+#voci .nastro{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#voci ul{display:flex;flex:none;margin:0;padding:0;list-style:none}
+#voci li{flex:none;padding-inline:clamp(24px,2.8vw,48px);white-space:nowrap;transition:opacity .3s ease-out}
+#voci q{display:block;font:300 clamp(24px,2.3vw,36px)/1.25 var(--font-light);quotes:"“" "”"}
+@media(hover:hover){#voci .nastro:hover li:not(:hover){opacity:.45}}
+@keyframes scorre{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){#voci .nastro{overflow-x:auto}}
+</style>
+<section id="voci"><div class="w"><h2>Cosa dicono di noi</h2></div>
+  <div class="nastro" tabindex="0" role="group" aria-label="Commenti del pubblico"><div class="corsia"><ul>
+    <li><q>Vi siete divertiti e noi con voi!</q></li>
+    <li><q>Finalmente una band con musicisti top e belle persone! Viva voi!</q></li>
+    <li><q>Stratosferici, io c’ero!</q></li>
+    <li><q>Veramente molto bravi. Una canzone più bella dell’altra.</q></li>
+    <li><q>Uno spettacolo indimenticabile!</q></li>
+    <li><q>C’ero anche io, siete stati fantastici.</q></li>
+    <li><q>Finalmente un grande ritorno di veri musicisti, grandi ragazzi.</q></li>
+    <li><q>Bravissimi come sempre.</q></li>
+    <li><q>C’ero anche io, serata top!</q></li>
+    <li><q>Siete una band FAVOLOSA!</q></li>
+    <li><q>Grazie a voi per la bellissima serata.</q></li>
+    <li><q>C’ero anch’io. Wowwww</q></li>
+  </ul></div></div>
+</section>
+
+<style>
+#foto{padding-bottom:var(--section)}
+#galleria{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--gap);margin-top:clamp(28px,3.6vw,48px)}
+#galleria button{display:block;padding:0;border:0;background:var(--color-paper-2);cursor:pointer;overflow:clip;aspect-ratio:16/9;grid-column:span 3}
+#galleria .c6{grid-column:span 6;aspect-ratio:21/9}#galleria .c4{grid-column:span 4}#galleria .c2{grid-column:span 2;aspect-ratio:auto}
+#galleria button{position:relative}
+#galleria img,#galleria video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media(max-width:640px){#galleria{grid-template-columns:repeat(2,minmax(0,1fr))}#galleria button{grid-column:span 1}#galleria .c6,#galleria .c4,#galleria .c2{grid-column:span 2;aspect-ratio:16/9}}
+dialog{border:0;padding:0;margin:auto;background:none;color:var(--color-ink);width:min(96vw,1600px);max-width:none;max-height:96dvh}
+dialog::backdrop{background:var(--color-paper)}
+#grande>*{width:100%;max-height:calc(96dvh - 80px);object-fit:contain}
+dialog nav{display:flex;justify-content:center;gap:24px;padding-top:16px}
+dialog nav .link{background:none;border:0;padding:0;cursor:pointer;text-decoration:underline}
+</style>
+<section id="foto" class="s"><div class="w"><h2>Foto gallery</h2><div id="galleria"></div>
+  <noscript><img src="foto/02-duetto.jpg" alt="Le due voci sul palco"><img src="foto/03-band.jpg" alt="La band con il pubblico"></noscript></div>
+<dialog id="zoom" aria-label="Galleria"><div id="grande"></div><nav aria-label="Scorri"><button class="link" id="prec" type="button">Precedente</button><button class="link" id="succ" type="button">Successiva</button><button class="link" id="chiudi" type="button">Chiudi</button></nav></dialog>
+</section>
+
+<style>
+#contatti{background:var(--color-magenta);color:var(--color-paper);padding-block:clamp(64px,8vw,120px) clamp(36px,5vw,72px)}
+#contatti h2{font-size:clamp(40px,7.4vw,120px)}
+#contatti p{font-size:clamp(20px,1.9vw,28px);font-weight:600;line-height:1.3;max-width:34ch;margin-top:20px}
+.numeri{display:grid;grid-template-columns:max-content max-content;gap:clamp(4px,.8vw,12px) clamp(20px,2.4vw,40px);margin:clamp(28px,3.4vw,48px) 0 clamp(28px,3vw,44px);padding:0;list-style:none}
+.numeri li{display:contents}
+.numeri a{display:grid;grid-template-columns:subgrid;grid-column:span 2;align-items:baseline;min-height:48px;align-content:center;color:inherit;text-decoration:none;white-space:nowrap;font-size:clamp(26px,3.6vw,56px);line-height:1.1}
+.numeri span{font-family:var(--font-light);font-weight:300}
+.numeri b{font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.numeri a:hover b{text-decoration:underline;text-decoration-thickness:.06em;text-underline-offset:.14em}
+#contatti .btn{background:var(--color-paper);color:var(--color-ink)}#contatti .btn:is(:hover,:focus-visible){color:var(--color-paper)}
+#contatti{--color-focus:var(--color-paper)}
+.kit{margin-top:clamp(28px,3vw,44px)}
+#contatti #apri-kit{background:transparent;color:var(--color-paper);box-shadow:inset 0 0 0 2px var(--color-paper);gap:12px}
+#apri-kit svg{transition:transform .25s ease-out}#apri-kit[aria-expanded=true] svg{transform:rotate(180deg)}
+#kit{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gap);margin:16px 0 0;padding:0;list-style:none}
+#kit[hidden]{display:none}
+#kit a{display:flex;flex-direction:column;justify-content:space-between;gap:28px;height:100%;padding:20px;border-radius:4px;background:var(--color-paper);color:var(--color-ink);text-decoration:none}
+#kit b{font-size:clamp(20px,1.8vw,28px);font-weight:700;letter-spacing:-.02em;line-height:1.1}
+#kit small{font-size:var(--text-sm);color:var(--color-muted)}
+#kit a:is(:hover,:focus-visible){background:var(--color-ink);color:var(--color-paper)}#kit a:is(:hover,:focus-visible) small{color:var(--color-paper)}
+#contatti #kit-nota{margin-top:14px;font-size:var(--text-sm);max-width:none}#kit-nota:empty{display:none}
+@media(max-width:860px){#kit{grid-template-columns:repeat(2,minmax(0,1fr))}#kit a{padding:16px}}
+@media(max-width:350px){#contatti #apri-kit{padding-inline:12px;gap:6px}}
+#contatti .azioni{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+</style>
+<section id="contatti" class="luce"><div class="w"><h2>Contattaci</h2>
+  <p>Info e booking per feste di paese, locali, piazze ed eventi privati.</p>
+  <ul class="numeri">
+    <li><a href="tel:+393478400456" aria-label="Chiama Corrado, 347 840 0456"><span>Corrado</span><b>347 840 0456</b></a></li>
+    <li><a href="tel:+393923698799" aria-label="Chiama Simone, 392 369 8799"><span>Simone</span><b>392 369 8799</b></a></li>
+  </ul>
+  <div class="azioni"><a class="btn luce" href="mailto:dancemania.eventi@gmail.com">dancemania.eventi@gmail.com</a><a class="link" href="https://www.instagram.com/dancemania.music" target="_blank" rel="noopener">Instagram, @dancemania.music</a></div>
+  <div class="kit" id="organizzatori"><button class="btn luce" type="button" id="apri-kit" aria-expanded="false" aria-controls="kit">Materiali per gli organizzatori<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button>
+    <ul id="kit" hidden>
+      <li><a href="organizzatori/dancemania-logo.png" download><b>Logo</b><small>PNG senza sfondo, 889 KB</small></a></li>
+      <li><a href="organizzatori/dancemania-scheda-tecnica.pdf" download><b>Scheda tecnica</b><small>PDF, palco e canali, 1,4 MB</small></a></li>
+      <li><a href="organizzatori/dancemania-press-kit.pdf" download><b>Press kit</b><small>PDF, 5 pagine, 2,2 MB</small></a></li>
+      <li><a href="organizzatori/dancemania-foto.zip" download><b>Foto in alta</b><small>ZIP, 6 foto, 5,2 MB</small></a></li>
+    </ul><p id="kit-nota" role="status"></p></div>
+</div></section>
+</main>
+
+<script>
+{
+/* ---------- IMPOSTAZIONI ----------
+   CALENDARIO: link CSV del Google Sheet (File > Condividi > Pubblica sul web > CSV).
+   Finché è vuoto il sito usa le date scritte qui sotto.
+   REPO: "utente/repository" di GitHub. Serve solo con un dominio personalizzato. */
+const CALENDARIO='';
+const REPO='';
+const DATE=`Data,Evento,Città,Link,Mostra sul sito
+2026-05-22,Spirit de Milan,Milano,,sì
+2026-05-23,Festa di paese,Busto Arsizio,,sì
+2026-06-20,Festa di paese,Busto Arsizio,,sì
+2026-07-03,Festa di paese,Bareggio,,sì
+2026-07-04,Notte Bianca,Carugate,,sì
+2026-07-11,Festa di paese,Pozzaglio (CR),,sì
+2026-07-25,Festa di paese,Lissone,,sì
+2026-08-29,Festa di paese,Gorgonzola,,sì
+2026-09-05,Festa di paese,Robbiate,,sì
+2026-09-12,Seregno,Seregno,,sì
+2026-09-18,Brescia,Brescia,,sì
+2026-09-26,Evento privato,,,sì
+2026-10-03,Festa di paese,Busto Arsizio,,sì
+2026-12-31,Capodanno,Varenna,,sì
+2027-01-09,The Club,Senago,,sì
+2027-01-22,Spirit de Milan,"Ex Macello, via Molise 62, Milano",,sì
+2027-02-05,O’Connors Pub,Verbania,,sì`;
+const FOTO=['01-arancio.jpg','02-duetto.jpg','03-band.jpg','04-fiamme.mp4','05-chitarra-led.jpg','06-chitarre.mp4','07-braccia.jpg','08-pugno.jpg','09-scintille.jpg','10-mani.jpg','11-pubblico.mp4'].map(n=>'foto/'+n);
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const el=(t,txt,...k)=>{const e=document.createElement(t);if(txt)e.textContent=txt;e.append(...k);return e};
+const online=location.protocol.startsWith('http')&&!/claude/.test(location.hostname);
+
+/* video in loop: partono solo quando si vedono, restano fermi se il dispositivo chiede meno movimento */
+const fermi=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const inVista=new Set();
+const muovi=v=>{const va=!fermi&&inVista.has(v)&&(!v.closest('#schermo')||v.classList.contains('su'));if(va)v.play().catch(()=>{});else v.pause()};
+const occhio=new IntersectionObserver(es=>es.forEach(e=>{e.isIntersecting?inVista.add(e.target):inVista.delete(e.target);muovi(e.target)}),{rootMargin:'120px'});
+if(fermi)$('#apertura').pause();
+$$('.hero video,#schermo video,#promo video').forEach(v=>{v.muted=true;occhio.observe(v)});
+
+/* menu ad hamburger sugli schermi stretti: si chiude scegliendo una voce, con Esc o allargando la finestra */
+const menu=apri=>{const b=$('#menu');b.setAttribute('aria-expanded',apri);b.setAttribute('aria-label',apri?'Chiudi il menu':'Apri il menu');document.documentElement.classList.toggle('aperto',apri);$('main').inert=apri};
+const aperto=()=>$('#menu').getAttribute('aria-expanded')==='true';
+$('#menu').onclick=()=>menu(!aperto());
+$('header').addEventListener('click',e=>{if(e.target.closest('a')&&aperto())menu(false)},true);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&aperto()){menu(false);$('#menu').focus()}});
+matchMedia('(min-width:1021px)').addEventListener('change',e=>{if(e.matches)menu(false)});
+
+/* luce che segue il puntatore: ogni elemento .luce riceve la distanza dal proprio centro */
+if(!fermi)addEventListener('pointermove',e=>{
+  for(let n=e.target.closest?.('.luce');n;n=n.parentElement?.closest('.luce')){
+    const q=n.getBoundingClientRect();
+    n.style.setProperty('--mx',(e.clientX-q.left-q.width/2).toFixed(0)+'px');n.style.setProperty('--my',(e.clientY-q.top-q.height/2).toFixed(0)+'px')}
+},{passive:true});
+
+/* la band: ogni nome accende il suo video */
+const nomi=$$('#nomi button'),scene=$$('#schermo video');
+const accendi=i=>{nomi.forEach((b,k)=>b.setAttribute('aria-pressed',k===i));scene.forEach((v,k)=>{v.classList.toggle('su',k===i);muovi(v)})};
+nomi.forEach((b,i)=>{b.onclick=()=>accendi(i);if(matchMedia('(hover:hover)').matches)b.onpointerenter=()=>accendi(i)});
+
+/* commenti: la fila si ripete per scorrere senza stacchi; si ferma col mouse sopra, finché si tiene il dito o con la tastiera */
+if(!fermi){const n=$('#voci .nastro'),c=$('#voci .corsia'),u=c.firstElementChild,k=u.cloneNode(true);k.setAttribute('aria-hidden','true');c.append(k);
+  const passo=()=>c.style.setProperty('--durata',u.offsetWidth/55+'s');passo();document.fonts?.ready.then(passo);
+  n.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')n.classList.add('ferma')});
+  ['pointerup','pointercancel','pointerleave'].forEach(t=>n.addEventListener(t,()=>n.classList.remove('ferma')));
+  n.addEventListener('contextmenu',e=>{if(!matchMedia('(pointer:fine)').matches)e.preventDefault()})}
+
+/* materiali per gli organizzatori */
+const kit=apri=>{$('#kit').hidden=!apri;$('#apri-kit').setAttribute('aria-expanded',apri);if(!apri)$('#kit-nota').textContent=''};
+$('#apri-kit').onclick=()=>kit($('#kit').hidden);
+$$('a.org').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();kit(true);$('#organizzatori').scrollIntoView({block:'center',behavior:fermi?'instant':'smooth'});$('#apri-kit').focus({preventScroll:true})}));
+if(location.hash==='#organizzatori')kit(true);
+if(!online)$('#kit').onclick=e=>{if(e.target.closest('a')){e.preventDefault();$('#kit-nota').textContent='In questa anteprima i download sono disattivati: funzioneranno con il sito online.'}};
+
+/* promo: il video parte qui dentro, YouTube si carica solo dopo il click */
+$('#promo').addEventListener('click',e=>{
+  e.preventDefault();
+  let f;
+  if(online){f=el('iframe');f.src='https://www.youtube-nocookie.com/embed/v9tK5nKnwFQ?autoplay=1&rel=0';
+    f.title='Video promo DanceMania';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin'}
+  else{/* anteprima: qui YouTube non si carica, parte una copia del promo */
+    f=el('video');f.src='video/promo-anteprima.mp4';f.controls=true;f.autoplay=true;f.playsInline=true;f.setAttribute('aria-label','Video promo DanceMania')}
+  const d=el('div','',f);d.id='promo';occhio.unobserve(e.currentTarget.querySelector('video'));e.currentTarget.replaceWith(d);f.focus();
+});
+
+/* a capo: articoli, preposizioni e congiunzioni restano attaccati alla parola che segue */
+const lega=n=>{const w=document.createTreeWalker(n,NodeFilter.SHOW_TEXT);
+  while(w.nextNode()){const t=w.currentNode,v=t.data.replace(/(?<![\p{L}\p{N}’'])(il|lo|la|i|gli|le|l’|un|uno|una|di|a|da|in|con|coi|col|su|per|tra|fra|e|ed|o|ci|si|del|dello|della|dei|degli|delle|al|allo|alla|ai|agli|alle|dal|dalla|dai|dagli|dalle|nel|nella|nei|sul|sulla|sui|via|piazza)[ \n]+/giu,'$1\u00a0').replace(/(\p{L}) (?=\d{1,4}(,|$))/gu,'$1\u00a0');if(v!==t.data)t.data=v}};
+lega(document.querySelector('main')||document.body);
+
+/* calendario */
+const righe=t=>t.trim().split(/\r?\n/).slice(1).map(r=>[...r.matchAll(/(?:^|,)(?:"((?:[^"]|"")*)"|([^,]*))/g)].map(m=>(m[1]?.replace(/""/g,'"')??m[2]??'').trim()));
+const giorno=s=>{let m=s.match(/^(\d{4})-(\d\d?)-(\d\d?)/);if(m)return new Date(m[1],m[2]-1,m[3]);m=s.match(/^(\d\d?)[\/.-](\d\d?)[\/.-](\d{4})/);return m?new Date(m[3],m[2]-1,m[1]):null};
+function calendario(csv){
+  const oggi=new Date();oggi.setHours(0,0,0,0);
+  const v=righe(csv).map(([d='',ev='',ci='',li='',si=''])=>({d:giorno(d),ev,ci,li,si})).filter(x=>x.d&&!/^no/i.test(x.si)).sort((a,b)=>a.d-b.d);
+  const f=(d,o)=>d.toLocaleDateString('it-IT',o);
+  let prima=null;
+  $('#calendario').replaceChildren(...v.map(x=>{
+    const t=el('time',f(x.d,{day:'numeric'}));t.dateTime=f(x.d,{year:'numeric'})+'-'+f(x.d,{month:'2-digit'})+'-'+f(x.d,{day:'2-digit'});
+    const d=el('div','',el('b',x.ev||x.ci));if(x.ci&&x.ci!==x.ev)d.append(el('span',x.ci));
+    if(/^https:\/\//.test(x.li)){const a=el('a','Dettagli');a.href=x.li;a.target='_blank';a.rel='noopener';a.className='link';d.append(a)}
+    const li=el('li','',t,el('small',f(x.d,{month:'long',year:'numeric'})+', '+f(x.d,{weekday:'long'})),d);li.className='luce';
+    if(x.d<oggi){li.classList.add('passata')}else prima??=li;
+    return li}));
+  const c=$('#calendario');lega(c);prima??=c.lastElementChild;
+  if(prima)c.scrollTo({left:prima.offsetLeft-c.offsetLeft-parseFloat(getComputedStyle(c).paddingLeft),behavior:'instant'});
+}
+calendario(DATE);
+const scorri=v=>{const c=$('#calendario');c.scrollBy({left:v*(c.firstElementChild.offsetWidth+12)*(innerWidth>900?3:1),behavior:fermi?'instant':'smooth'})};
+$('#indietro').onclick=()=>scorri(-1);$('#avanti').onclick=()=>scorri(1);
+if(CALENDARIO&&online)fetch(CALENDARIO).then(r=>r.ok?r.text():Promise.reject()).then(t=>{if(/^"?Data/i.test(t.trim()))calendario(t)}).catch(()=>{});
+
+/* galleria: su GitHub mostra da sola tutto ciò che c'è nella cartella "foto" (jpg, png, webp, mp4), in ordine di nome */
+let lista=[],pos=0;
+const media=(src,i,grande)=>{
+  if(/\.mp4$/i.test(src)){const v=el('video');v.muted=true;v.loop=true;v.playsInline=true;v.preload='metadata';v.src=src;v.setAttribute('aria-label','DanceMania dal vivo, clip '+(i+1));if(grande&&!fermi)v.autoplay=true;if(grande)v.controls=true;return v}
+  const im=el('img');im.src=src;im.alt='DanceMania dal vivo, foto '+(i+1);if(!grande)im.loading='lazy';im.decoding='async';return im};
+function galleria(l){
+  lista=l;const passo=[6,3,3,4,2,6,3,3,2,4];let somma=0;
+  $('#galleria').replaceChildren(...l.map((src,i)=>{
+    let c=passo[i%10];if(i===l.length-1)c=6-somma%6;somma+=c;
+    const m=media(src,i),b=el('button','',m);b.type='button';b.className='c'+c;b.setAttribute('aria-label','Ingrandisci, '+(i+1)+' di '+l.length);b.onclick=()=>{mostra(i);$('#zoom').showModal()};
+    if(m.tagName==='VIDEO')occhio.observe(m);return b}));
+}
+const mostra=i=>{pos=(i+lista.length)%lista.length;$('#grande').replaceChildren(media(lista[pos],pos,true))};
+$('#prec').onclick=()=>mostra(pos-1);$('#succ').onclick=()=>mostra(pos+1);$('#chiudi').onclick=()=>$('#zoom').close();
+$('#zoom').onclose=()=>$('#grande').replaceChildren();
+$('#zoom').onclick=e=>{if(e.target===e.currentTarget)e.currentTarget.close()};
+$('#zoom').onkeydown=e=>{if(e.target.tagName==='VIDEO')return;if(e.key==='ArrowLeft')mostra(pos-1);if(e.key==='ArrowRight')mostra(pos+1)};
+galleria(FOTO);
+
+/* cursore: palla da discoteca che gira (solo con il mouse) */
+if(matchMedia('(hover:hover) and (pointer:fine)').matches){
+  const N=38,D=2,G=36,cv=el('canvas');cv.id='palla';cv.width=cv.height=N*D;cv.setAttribute('aria-hidden','true');document.body.append(cv);
+  const g=cv.getContext('2d'),R=N*D/2-2,st=getComputedStyle(document.documentElement),tinte=['magenta','arancio','giallo'].map(n=>st.getPropertyValue('--color-'+n));
+  const righeP=8,caso=(a,b)=>{const x=Math.sin(a*127.1+b*311.7)*43758.5;return x-Math.floor(x)};
+  const disegna=a=>{
+    g.setTransform(1,0,0,1,N*D/2,N*D/2);g.clearRect(-N*D,-N*D,N*D*2,N*D*2);
+    g.fillStyle='#15151c';g.beginPath();g.arc(0,0,R,0,7);g.fill();
+    for(let i=0;i<righeP;i++){
+      const l0=-Math.PI/2+Math.PI*i/righeP,l1=l0+Math.PI/righeP,lm=(l0+l1)/2,n=Math.max(5,Math.round(18*Math.cos(lm)));
+      for(let k=0;k<n;k++){
+        const w=2*Math.PI/n,b=((k*w+a)%(2*Math.PI))-Math.PI,b1=b+w*.88,m=(b+b1)/2;if(Math.cos(m)<.02)continue;
+        const X=(q,l)=>R*Math.cos(l)*Math.sin(Math.max(-1.57,Math.min(1.57,q))),Y=l=>R*Math.sin(l);
+        const luce=Math.max(0,Math.cos(m+.6)*Math.cos(lm+.55)),q=caso(i,k),lampo=caso(i+9,Math.floor(k+a*2.5))>.86;
+        g.fillStyle=q>.72?tinte[k%3]:`hsl(265 14% ${Math.round(24+luce*62)}%)`;if(lampo)g.fillStyle='#fff';
+        g.beginPath();g.moveTo(X(b,l0+.03),Y(l0+.03));g.lineTo(X(b1,l0+.03),Y(l0+.03));g.lineTo(X(b1,l1-.03),Y(l1-.03));g.lineTo(X(b,l1-.03),Y(l1-.03));g.fill()}}
+    g.strokeStyle='#fff';g.lineWidth=2;g.beginPath();g.arc(0,0,R,0,7);g.stroke()};
+  let giro=0,ultimo=0,visto=false;
+  const gira=t=>{if(!visto)return;if(t-ultimo>1000/G){giro+=(t-ultimo||16)/1000*1.7;ultimo=t;disegna(giro)}if(!fermi)requestAnimationFrame(gira)};
+  const via=()=>{visto=false;cv.style.opacity=0;document.documentElement.classList.remove('palla')};
+  addEventListener('pointermove',e=>{
+    if(e.pointerType!=='mouse'||e.target.tagName==='IFRAME'||e.target.controls)return via();
+    cv.style.transform=`translate(${e.clientX-N/2}px,${e.clientY-N/2}px) scale(${e.target.closest?.('a,button,li.luce')?.72:1})`;
+    if(!visto){visto=true;ultimo=performance.now();cv.style.opacity=1;document.documentElement.classList.add('palla');disegna(giro);requestAnimationFrame(gira)}},{passive:true});
+  document.documentElement.addEventListener('pointerleave',via);
+  /* dentro la galleria ingrandita la palla deve stare sopra */
+  new MutationObserver(()=>($('#zoom').open?$('#zoom'):document.body).append(cv)).observe($('#zoom'),{attributes:true,attributeFilter:['open']});
+}
+const gh=location.hostname.match(/^([\w-]+)\.github\.io$/),cart=location.pathname.split('/')[1];
+const repo=REPO||(gh?`${gh[1]}/${cart&&!cart.includes('.')?cart:gh[0]}`:'');
+if(repo&&online)fetch(`https://api.github.com/repos/${repo}/contents/foto`).then(r=>r.ok?r.json():Promise.reject()).then(a=>{
+  const l=a.filter(x=>/\.(jpe?g|png|webp|mp4)$/i.test(x.name)).map(x=>'foto/'+encodeURIComponent(x.name));if(l.length)galleria(l)}).catch(()=>{});
+}
+</script>
+</body>
+</html>
